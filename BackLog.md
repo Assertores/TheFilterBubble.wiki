@@ -6,4 +6,5 @@
 | 4 | als spieler, kann ich sehen ob ich einen filter gefunden habe oder nicht, damit ich abschätzen kann wie weit ich bin und ob ichs richtig gemacht habe | [Filter Feedback](https://github.com/Assertores/TheFilterBubble/wiki/Filter-Feedback) | 3 | Should Have | 3 | x |
 | 3 | als designer, kann ich filter und feeds als csv datein speichern, damit ich die daten leichter erzeugen und managen kann | [CSV daten](https://github.com/Assertores/TheFilterBubble/wiki/CSV-daten) | 4 | Should Have | 5 | x |
 | 5 | als spieler, kann ich stats sehen, damit ich mich einschätzen kann wie gut ich bin | [N/A]() | 5 | Nice to Have | 2 |  |
-| 6 | als spieler, kann ich eine sprache auswählen, damit ich in meiner nativen sprache spielen kann | [N/A]() | 6 | Nice to Have | 3 | |
+| 8 | als spieler, kann ich zu einem MainMenu kommen, damit ich einstellungen vornehmen kann und selbst entscheiden kann wann ich anfangen will. | [Main menu](https://github.com/Assertores/TheFilterBubble/wiki/Main-Menu) | 6 | Nice to Have | 3 | |
+| 6 | als spieler, kann ich eine sprache auswählen, damit ich in meiner nativen sprache spielen kann | [N/A]() | 7 | Nice to Have | 3 | |

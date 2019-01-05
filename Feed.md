@@ -34,4 +34,4 @@ als spieler, kann ich nachrichtenfeeds reinkommen sehen, damit ich zurückschlie
 - `Feed.Duration` warten
 - neuen Feed auswählen (zu punkt 3 springen)
 # Vortsetzungen
-NO
+- [CSV](https://github.com/Assertores/TheFilterBubble/wiki/CSV-daten)

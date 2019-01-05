@@ -16,7 +16,7 @@ als spieler, kann ich nach filterbegriffen suchen, damit ich meine filter langsa
 | Name | Typ | Beschreibung | Standardwert |
 | ----- | ----- | ----- | ---- |
 | `Filter.Startanzahl` | int | wie fiele filter man herausfinden muss | 5 |
-| `Filter.Liste` | List<Filter> | die filter die es gibt, mit varianten in der schreibweise | |
+| `Filter.Liste` | Filter[] | die filter die es gibt, mit varianten in der schreibweise | |
 ## Abhängigkeiten
 NO
 ## Art Anforderungen
@@ -31,4 +31,4 @@ NO
   - sonst
     - geben wir feedback
 # Vortsetzungen
-NO
+ -[CSV](https://github.com/Assertores/TheFilterBubble/wiki/CSV-daten)
